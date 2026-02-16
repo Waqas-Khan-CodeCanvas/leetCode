@@ -1,0 +1,15 @@
+{
+  "name": "leetcode-practice",
+  "version": "1.0.0",
+  "description": "Professional LeetCode solutions in JavaScript | MERN stack style",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node scripts/testAll.js"
+  },
+  "author": "waqas khan",
+  "license": "MIT",
+  "devDependencies": {
+    "chalk": "^5.3.0"
+  }
+}
